@@ -150,7 +150,7 @@ is proven in a real Chromium browser against a demo app.
 
 ## Source and package
 
-- Declaration: `flow.osy` (`control FlowCanvas<TNode, TEdge>`, `FlowNodeType`, `FlowPort`, `FlowTool`)
+- Declaration: `FlowCanvas.osy` (`control FlowCanvas<TNode, TEdge>`), with `FlowNodeType.osy`, `FlowPort.osy` and `FlowTool.osy` beside it
 - Shim: `flow.ts` → `flow.js` (`osy control build`), stylesheet `flow.css`
 - Layout: `layout.ts` — the layered layout and the edge router, with nothing third-party in it
 - Chunks: `xyflow-system.js` (XY — `@xyflow/system` 0.0.83 + d3, pinned exactly) and `layered-layout.js` (Layout —

@@ -1,0 +1,9 @@
+namespace Osysharp.Diagrams;
+
+/// A button of the app's own in the canvas's corner toolbar — beside zoom and fit, so an editor's verbs (Save, Discard,
+/// a tidy in another direction) sit where the person is looking. `Run` is any action: the app's own, or one of the
+/// canvas's commands (`Run = FlowCanvas.Layout`).
+public class FlowTool {
+  public string Label;
+  public Action Run;
+}

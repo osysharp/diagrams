@@ -1,0 +1,8 @@
+namespace Osysharp.Diagrams;
+
+/// A node TYPE — a name the app's rows carry and its template is written against, and the ports every node of that
+/// type has. `slots from nodeTypes.Name` makes each name a template the call site writes: `slot Step { s => … }`.
+public class FlowNodeType {
+  public string Name;
+  public FlowPort[] Ports;
+}

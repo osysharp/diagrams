@@ -1,0 +1,9 @@
+namespace Osysharp.Diagrams;
+
+/// One connection point on a node type. `Id` names it (an edge records which port it leaves and enters by);
+/// `Kind` is `source` (edges leave) or `target` (edges arrive); `Side` is where on the node's border it sits.
+public class FlowPort {
+  public string Id;
+  public string Kind;
+  public string Side;
+}

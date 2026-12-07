@@ -1,3 +1,5 @@
+namespace Osysharp.Diagrams;
+
 // Flow@0 — a node/edge modelling CANVAS (`using Osysharp.Diagrams;`). Preview (0.x); reference `osy docs ui-flow-kit`.
 //
 // The drawing and dragging are React Flow's framework-independent core, `@xyflow/system` (MIT), shipped as a chunk.
@@ -10,31 +12,6 @@
 // free, and why the control holds no model of its own. Step-by-step undo is the unit of work's SAVEPOINTS: the
 // `gesture` event comes first in every edit, the app marks there (`UnitOfWork.Mark(label)`), and Ctrl+Z is
 // `UnitOfWork.Undo()` on a button with `shortcut: "Mod+Z"`.
-
-namespace Osysharp.Diagrams;
-
-/// A button of the app's own in the canvas's corner toolbar — beside zoom and fit, so an editor's verbs (Save, Discard,
-/// a tidy in another direction) sit where the person is looking. `Run` is any action: the app's own, or one of the
-/// canvas's commands (`Run = FlowCanvas.Layout`).
-public class FlowTool {
-  public string Label;
-  public Action Run;
-}
-
-/// One connection point on a node type. `Id` names it (an edge records which port it leaves and enters by);
-/// `Kind` is `source` (edges leave) or `target` (edges arrive); `Side` is where on the node's border it sits.
-public class FlowPort {
-  public string Id;
-  public string Kind;
-  public string Side;
-}
-
-/// A node TYPE — a name the app's rows carry and its template is written against, and the ports every node of that
-/// type has. `slots from nodeTypes.Name` makes each name a template the call site writes: `slot Step { s => … }`.
-public class FlowNodeType {
-  public string Name;
-  public FlowPort[] Ports;
-}
 
 /// A node-and-edge modelling canvas: pan, zoom, drag nodes, draw edges between ports, select and delete — by mouse
 /// and by keyboard. Nodes and edges are the app's own rows; each node renders through the template written for its type.
